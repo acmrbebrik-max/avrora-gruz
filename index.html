@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ООО «АВРОРА» — грузоперевозки по России до 5 тонн</title>
+<meta name="description" content="Грузоперевозки по России до 5 тонн на тентованном КАМАЗе 4308. Расскажите о грузе и маршруте, чтобы узнать стоимость рейса.">
+<meta name="theme-color" content="#ffffff"><link rel="icon" href="mark.svg">
+<link rel="preload" as="font" href="cyrillic.woff2" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="road.webp">
+<link rel="stylesheet" href="site.css"><script defer src="app.js"></script>
+</head><body>
+<svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+<symbol id="telegram" viewBox="0 0 24 24"><path d="M21.7 4.1 18 20q-.3 1.5-2 .5l-6-4.4-3 2.8-1-5.8-4.2-1.6Q.3 11 2.1 10.1L20.5 3q1.6-.6 1.2 1.1Z" fill="currentColor" stroke="none"/><path d="M7 13 17 7l-7 7" stroke="white" stroke-width="1.25"/></symbol>
+<symbol id="mass" viewBox="0 0 48 48"><path d="M13 16h22l7 25H6z"/><circle cx="24" cy="10" r="6"/><path d="M17 25h14m-7 0v10" class="accent"/></symbol>
+<symbol id="volume" viewBox="0 0 48 48"><path d="m24 3 19 10.5v21L24 45 5 34.5v-21L24 3ZM5 13.5 24 24l19-10.5M24 24v21"/><path d="m14.5 8.25 19 10.5v9" class="accent"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 11.6a9 9 0 0 1-9.2 9A10 10 0 0 1 7 19.4L2.5 21l1.6-4.6A9 9 0 1 1 21 11.6Z"/><path d="M8 10h8m-8 4h5"/></symbol>
+<symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 7h8M8 11h.2M12 11h.2M16 11h.2M8 14.5h.2M12 14.5h.2M16 14.5V18M8 18h.2M12 18h.2"/></symbol>
+<symbol id="truck" viewBox="0 0 48 48"><path d="M4 33V10h25v23H16M4 33h4m21-17h9l6 9v8h-4m-8 0h-3"/><path class="accent" d="M34 16v9h10M2 17h12M6 22h5"/><circle cx="12" cy="34" r="4.3"/><circle cx="36" cy="34" r="4.3"/></symbol>
+<symbol id="phone" viewBox="0 0 48 48"><path d="M14 6 8 8c-3 1-3 6-1 12 3 10 13 19 23 22 5 1 8 0 9-2l3-6q1-2-2-4l-7-4q-2-1-4 1l-3 4a27 27 0 0 1-10-10l4-4q1-1 0-3l-3-7q-1-2-3-1Z"/><path class="accent" d="M27 6a16 16 0 0 1 15 15m-15-8a9 9 0 0 1 8 8"/></symbol>
+<symbol id="shield" viewBox="0 0 48 48"><path d="M24 4c6 4 11 6 17 7v11c0 11-7 18-17 22C13 39 7 32 7 22V11c7-1 12-4 17-7Z"/><path class="accent" d="m16 23 5 5 11-11"/></symbol>
+<symbol id="cost" viewBox="0 0 48 48"><path d="M27 5H10C8 5 6 7 6 10v17l15 15q2 2 5 0l16-16q2-3 0-5Z"/><circle cx="15" cy="14" r="3"/><path class="accent" d="m20 28 9-9 4 4c4 4-2 10-6 6l-4-4m-3 2 5 5"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M8 10.5h5m-2.5-2.5v5M16 16l5 5"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="box" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7L12 2ZM3 7l9 5 9-5m-9 5v10M7.5 4.5l9 5v4"/></symbol>
+</svg>
+<header id="top"><div class="wrap bar">
+<a class="brand" href="#top" aria-label="АВРОРА, в начало"><img src="mark.svg" alt="" width="54" height="42"><span>АВРОРА</span></a>
+<nav id="nav" aria-label="Разделы сайта"><a href="#services">Услуги</a><a href="#vehicle">Наш транспорт</a><a href="#steps">Как работаем</a><a href="#faq">Вопросы</a></nav><div class="top-contact"><a href="tel:+79279419417"><svg class="icon"><use href="#phone"/></svg>+7 927 941-94-17</a></div>
+<button class="btn dark" data-contact><svg class="icon"><use href="#chat"/></svg>Связаться</button>
+<button class="menu" aria-controls="nav" aria-expanded="false" aria-label="Меню"><span></span><span></span></button>
+</div></header>
+<main>
+<section class="hero">
+<img class="hero-image" src="road.webp" alt="Оранжевый КАМАЗ с серым тентом на зимней трассе" width="1962" height="802" fetchpriority="high">
+<div class="wrap hero-body"><div class="eyebrow">Транспортная компания</div>
+<h1>Грузоперевозки<br>по России<span>.</span></h1>
+<p>Перевозим до 5 тонн на своём КАМАЗе. Работаем с&nbsp;бизнесом и&nbsp;частными клиентами.</p>
+<button class="btn primary" data-quote><svg class="icon"><use href="#calc"/></svg>Узнать стоимость</button>
+</div>
+</section>
+<div class="benefits"><div class="wrap benefits-inner">
+<div><svg><use href="#truck"/></svg><div><h3>Своя машина</h3><p>Тентованный КАМАЗ 4308</p></div></div>
+<div><svg><use href="#mass"/></svg><div><h3>До 5 тонн</h3><p>Грузоподъёмность</p></div></div>
+<div><svg><use href="#volume"/></svg><div><h3>55,6 м³</h3><p>Объём кузова</p></div></div>
+<div><svg><use href="#phone"/></svg><div><h3>Прямая связь</h3><p>Общение с водителем</p></div></div>
+</div></div>
+<section class="section tinted" id="services"><div class="wrap">
+<div class="eyebrow">Услуги</div><h2>Что перевозим</h2>
+<div class="cargo">
+<article><div class="ill"><img src="pallet.svg" alt="" loading="lazy"></div><h3>Товары на паллетах</h3><p>Партии товаров и коробки для магазинов и складов. Для расчёта укажите количество паллет и общий вес.</p><button class="choose" data-quote="Товары на паллетах">Запросить расчёт</button></article>
+<article><div class="ill"><img src="home.svg" alt="" loading="lazy"></div><h3>Мебель и вещи</h3><p>Домашние и офисные переезды. Сообщите размеры самой крупной вещи и нужна ли помощь с погрузкой.</p><button class="choose" data-quote="Мебель и вещи">Запросить расчёт</button></article>
+<article><div class="ill"><img src="crates.svg" alt="" loading="lazy"></div><h3>Оборудование</h3><p>Инструменты, техника и детали в упаковке. Заранее обсудим габариты, вес и способ погрузки.</p><button class="choose" data-quote="Оборудование">Запросить расчёт</button></article>
+</div></div></section>
+<section class="section" id="vehicle"><div class="wrap split">
+<button class="photo" aria-label="Увеличить фотографию КАМАЗа"><img src="kamaz.webp" width="1448" height="1086" alt="КАМАЗ 4308 с оранжевой кабиной и тентованным кузовом" loading="lazy"><span><svg class="icon"><use href="#zoom"/></svg></span></button>
+<div><div class="eyebrow">Наш транспорт</div><h2>КАМАЗ 4308</h2>
+<p class="intro">Тент защищает груз от снега и дождя. Перед рейсом проверим габариты и обсудим, как разместить груз в кузове.</p>
+<dl><div><dt>Кузов</dt><dd>Тентованный</dd></div><div><dt>Грузоподъёмность</dt><dd>до 5 тонн</dd></div><div><dt>Длина × ширина × высота</dt><dd>8,40 × 2,45 × 2,70 м</dd></div><div><dt>Объём кузова</dt><dd>≈ 55,6 м³</dd></div></dl>
+<button class="btn dark" data-contact="Подойдёт ли КАМАЗ для моего груза? ">Уточнить у водителя</button></div></div></section>
+<section class="section process" id="steps"><div class="wrap">
+<div class="eyebrow">Как работаем</div><h2>От звонка до выгрузки</h2>
+<div class="steps">
+<div><svg class="icon"><use href="#chat"/></svg><h3>Сообщаете маршрут</h3><p>Расскажите, откуда и куда везти, что за груз и когда нужна машина.</p></div>
+<div><svg class="icon"><use href="#calc"/></svg><h3>Согласуем цену</h3><p>Уточним детали погрузки, обсудим стоимость и время подачи.</p></div>
+<div><svg class="icon"><use href="#box"/></svg><h3>Забираем груз</h3><p>Водитель приедет по адресу. После погрузки сверим, всё ли на месте.</p></div>
+<div><svg class="icon"><use href="#pin"/></svg><h3>Доставляем</h3><p>Сообщим о прибытии и передадим груз получателю.</p></div>
+</div></div></section>
+<section class="section" id="faq"><div class="wrap questions">
+<div><div class="eyebrow">Вопросы</div><h2>Часто спрашивают</h2>
+<button class="btn dark" data-contact>Задать свой вопрос</button></div>
+<div class="faq">
+<details><summary>Как узнать стоимость перевозки?</summary><p>В сообщении укажите маршрут, примерную дату, вес и размеры груза. На цену влияют также количество остановок и время на погрузку. После уточнения деталей согласуем стоимость рейса.</p></details>
+<details><summary>Можно ли заказать машину в другой город?</summary><p>Мы возим грузы по России. Напишите, из какого города забрать груз, куда его доставить и к какой дате. Водитель проверит маршрут и сообщит, сможет ли взять заказ на этот день.</p></details>
+<details><summary>Что делать, если я не знаю точный вес?</summary><p>Укажите примерный вес, количество коробок или паллет и размеры самого крупного места. Если данных не хватит, уточним их до подтверждения рейса.</p></details>
+<details><summary>Нужно ли отдельно искать грузчиков?</summary><p>Уточните в сообщении, нужна ли помощь на погрузке или выгрузке. Возможность и стоимость такой помощи обсуждаем отдельно до выезда.</p></details>
+<details><summary>Можно ли запланировать несколько адресов?</summary><p>Да, перечислите дополнительные адреса в описании груза. Проверим, в каком порядке удобнее заехать в каждую точку, и согласуем маршрут.</p></details>
+</div></div></section>
+<section class="wrap final" id="contacts"><div><div class="eyebrow">ООО «АВРОРА»</div><h2>Свяжитесь с нами</h2><div class="contacts"><a href="tel:+79279419417"><svg class="icon"><use href="#phone"/></svg>+7 927 941-94-17</a><a href="tel:+79870443858"><svg class="icon"><use href="#phone"/></svg>+7 987 044-38-58</a><a href="https://t.me/fnjkeej" rel="noopener noreferrer" target="_blank"><svg class="icon"><use href="#telegram"/></svg>@fnjkeej</a></div></div><button class="btn primary" data-quote><svg class="icon"><use href="#calc"/></svg>Узнать стоимость</button></section>
+</main>
+<footer><div class="wrap bar"><a class="brand" href="#top"><img src="mark.svg" width="54" height="42" alt=""><span>АВРОРА</span></a><span>© ООО «АВРОРА», <span id="year"></span></span><a href="#top">Наверх</a></div></footer>
+<dialog id="order" aria-labelledby="modal-heading">
+<button class="close" aria-label="Закрыть" data-close><svg class="icon"><use href="#plus"/></svg></button>
+<div id="request"><div class="eyebrow">ООО «АВРОРА»</div><h2 id="modal-heading">Узнать стоимость</h2>
+<div id="reach" class="contacts"><a href="tel:+79279419417"><svg class="icon"><use href="#phone"/></svg>+7 927 941-94-17</a><a href="tel:+79870443858"><svg class="icon"><use href="#phone"/></svg>+7 987 044-38-58</a><a href="https://t.me/fnjkeej" rel="noopener noreferrer" target="_blank"><svg class="icon"><use href="#telegram"/></svg>@fnjkeej</a></div>
+<p id="lead"></p>
+<form id="inquiry">
+<fieldset id="route"><label>Откуда<input name="from" placeholder="Город или посёлок" maxlength="100" required></label><button type="button" class="swap" aria-label="Поменять города местами" title="Поменять города местами"><svg class="icon" viewBox="0 0 24 24"><path d="M3 8h17l-4-4m5 12H4l4 4"/></svg></button><label>Куда<input name="to" placeholder="Город или посёлок" maxlength="100" required></label></fieldset>
+<fieldset id="when"><label>Дата погрузки <span>по желанию</span><input type="date" name="date"></label><label>Вес <span>по желанию</span><input type="text" name="weight" placeholder="Например, 800 кг" maxlength="40"></label></fieldset>
+<label><span id="messageLabel">Что везём?</span><textarea rows="3" name="message" maxlength="1200" placeholder="Состав груза, размеры, количество мест" required></textarea></label>
+<p class="error" role="alert" hidden></p>
+<button class="btn primary" type="submit">Подготовить сообщение</button></form></div>
+<div id="draft" hidden><div class="eyebrow">ООО «АВРОРА»</div><h2>Сообщение в Telegram</h2><p>Проверьте текст и отправьте его в чате с @fnjkeej.</p><div class="preview-text"></div><a id="open-tg" class="btn dark" rel="noopener noreferrer" href="https://t.me/fnjkeej" target="_blank"><svg class="icon"><use href="#telegram"/></svg>Открыть Telegram</a><div class="draft-actions"><button type="button" id="revise">Изменить</button><button type="button" id="copy">Скопировать текст</button></div></div>
+</dialog>
+<dialog id="image-view" aria-label="Фотография автомобиля"><img src="kamaz.webp" alt="КАМАЗ 4308 на снегу" loading="lazy"><button class="close" aria-label="Закрыть" data-close><svg class="icon"><use href="#plus"/></svg></button></dialog>
+</body></html>
